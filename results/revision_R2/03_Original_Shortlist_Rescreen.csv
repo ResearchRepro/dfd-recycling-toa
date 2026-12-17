@@ -1,0 +1,8 @@
+cluster_id,cpc_class,function,n,TV,TR,TN,ROS,strict_retained,exclusion_reason
+100,G06,adopt modular design,10,0.000182,1.232575,-0.941387,-0.044818,False,Negative ROS; very low expert confirmation
+75,Y10,design disassembly and assembly connect mechanism,4,2.556203,0.778908,-0.557560,-0.123500,False,Residual CPC and negative ROS
+76,Y10,adopt modular design,3,1.043362,1.649271,0.592852,0.659120,False,Residual CPC
+41,B29,realize non destructive disassembly,2,1.734077,0.385196,0.585776,1.770749,False,Both experts rejected original function assignments
+16,B65,achieve tool free disassembly and assembly,4,0.630429,0.770,0.366245,-0.854948,False,Negative ROS
+102,G06,adjust assembly,4,0.205728,1.086825,-0.669323,-0.275846,False,Negative ROS
+81,G07,realize non destructive disassembly,1,0.332838,0.223065,1.138228,-1.453966,False,Negative ROS and singleton

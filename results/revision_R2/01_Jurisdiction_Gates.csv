@@ -1,0 +1,10 @@
+Indicator,CN_count,CN_denominator,CN_percent,Other_count,Other_denominator,Other_percent
+Analytical families,2806,2806,100.00,322,322,100.00
+At least one CPC class extracted,913,2806,32.54,229,322,71.12
+Field gate passed,253,2806,9.02,115,322,35.71
+Function gate passed,2709,2806,96.54,287,322,89.13
+Both gates passed,238,2806,8.48,109,322,33.85
+Function gate passed conditional on field gate,238,253,94.07,109,115,94.78
+Eligible field conditional on extracted CPC,253,913,27.71,115,229,50.22
+Direct parser among final assignments,28,238,11.76,1,109,0.92
+Semantic fallback among final assignments,210,238,88.24,108,109,99.08

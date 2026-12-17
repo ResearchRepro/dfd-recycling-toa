@@ -1,0 +1,5 @@
+setting,cpc_class,function,n,TV,TR,ROS,status
+cached_umap_mcs20,F21,adopt design convenient to disassemble and assemble,4,0.256154,0.611946,0.712502,Unverified
+umap_neighbors10_mcs15,B65,design disassembly and assembly connect mechanism,7,0.309572,0.243881,0.180523,Unverified
+umap_neighbors30_mcs15,C08,realize non destructive disassembly,2,2.869150,0.478195,0.806859,Unverified
+umap_neighbors30_mcs15,G07,adopt design convenient to disassemble and assemble,2,0.505574,0.077231,0.615385,Unverified

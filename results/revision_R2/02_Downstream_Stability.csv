@@ -1,0 +1,10 @@
+setting,function_variant,n_base_clusters,noise,base_ARI,n_fields,field_Jaccard,n_assignments,n_intersections,intersection_Jaccard,exact_membership_Jaccard,n_TV_TR,shortlist_Jaccard,n_strict_unverified
+original_saved_fields,original_function,29,0.55850384,1,13,1,347,73,1,1,7,1,0
+original_recomputed_fields,original_function,29,0.55850384,1,13,1,347,73,1,1,7,1,0
+cached_umap_mcs10,original_function,46,0.55210997,0.66224001,15,0.55555556,318,82,0.51960784,0.4362851,7,0.55555556,0
+cached_umap_mcs15,original_function,29,0.55626598,0.99075505,13,1,347,73,1,1,7,1,0
+cached_umap_mcs20,original_function,2,0.034846547,0.035169264,1,0.076923077,11,5,0.068493151,0.031700288,1,0,1
+cached_umap_mcs30,original_function,3,0.26086957,0.013325001,2,0.15384615,33,9,0.12328767,0.095100865,2,0,0
+cached_umap_mcs50,original_function,3,0.45492327,0.12027781,2,0.15384615,67,13,0.17808219,0.18965517,0,0,0
+umap_neighbors10_mcs15,original_function,24,0.38682864,0.33120151,12,0.5625,350,70,0.57142857,0.73383085,9,0.33333333,1
+umap_neighbors30_mcs15,original_function,25,0.65505115,0.47386522,14,0.42105263,345,76,0.39252336,0.45991561,7,0.27272727,2

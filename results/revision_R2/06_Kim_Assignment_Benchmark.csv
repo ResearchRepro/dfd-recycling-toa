@@ -1,0 +1,6 @@
+method,threshold,n_usable_input,n_assigned,coverage,n_intersections,n_observed_CPC,CPC_evidence_share
+Kim_assignment_matched_title_abstract_t045,0.45,3128,2142,0.68478261,81,85,0.03968254
+Kim_assignment_matched_title_abstract_coverage_matched,0.53885412,3128,347,0.1109335,54,30,0.086455331
+Kim_assignment_abstract_only_t045,0.45,3091,2201,0.7036445,73,84,0.038164471
+Kim_assignment_abstract_only_coverage_matched,0.52846229,3091,347,0.1109335,48,29,0.083573487
+R1_final,,3128,347,0.1109335,73,347,1
